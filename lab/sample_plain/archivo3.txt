@@ -1,0 +1,2 @@
+Paso 4: Genere un archivo de texto (ransom_note.txt) que contenga: la lista de
+archivos cifrados, y un mensaje ficticio sobre cómo se recuperaría el acceso a ellos.

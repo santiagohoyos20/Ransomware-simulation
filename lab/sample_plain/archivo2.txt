@@ -1,0 +1,3 @@
+Paso 3: Obtenga una clave simétrica y aplique un método de cifrado sobre archivos
+de ejemplo en el directorio lab/sample_cipher. Elimine todos los archivos en claro
+y solo deje los cifrados
